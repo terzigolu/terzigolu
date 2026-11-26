@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://yusufterzioglu.com"><b>yusufterzioglu.com</b></a> ·
   <a href="https://ramorie.com">ramorie.com</a> ·
   <a href="https://cubiclings.com">cubiclings.com</a> ·
   <a href="https://kaydur.com">kaydur.com</a> ·
