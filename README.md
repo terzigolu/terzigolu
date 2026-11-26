@@ -19,7 +19,7 @@ Software engineer focused on **React Native, TypeScript and AI agent systems**. 
     <td width="50%" valign="top"><a href="https://www.turna.com"><img src="assets/turna.jpg" alt="Turna" /></a></td>
     <td width="50%" valign="top">
       <h3><a href="https://www.turna.com">Turna</a></h3>
-      Mobile Developer & Scrum Master.<br />Travel app for flights, hotels, buses and ferries.
+      Senior Mobile Developer & Scrum Master.<br />Travel app for flights, hotels, buses and ferries.
       <br /><br />
       <img src="https://skillicons.dev/icons?i=react,ts" height="28" />
     </td>
