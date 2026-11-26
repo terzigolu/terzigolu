@@ -12,6 +12,20 @@
 
 I've been writing code for 15+ years, 7+ of them in **React Native & TypeScript**. These days I build with an agent team: one orchestrating session, specialised agents with clear owners, and a memory that outlives every session. Before software I built hardware: PCBs, GSM meter readers and IoT devices.
 
+## Day job
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><a href="https://www.turna.com"><img src="assets/turna.jpg" alt="Turna" /></a></td>
+    <td width="50%" valign="top">
+      <h3><a href="https://www.turna.com">Turna</a> <sub>2026–now</sub></h3>
+      Mobile developer and Scrum Master at Turna, a travel app for flights, hotels, buses, cars and ferries.
+      <br /><br />
+      <img src="https://skillicons.dev/icons?i=react,ts" height="28" />
+    </td>
+  </tr>
+</table>
+
 ## Building now
 
 <table>
@@ -84,6 +98,47 @@ I've been writing code for 15+ years, 7+ of them in **React Native & TypeScript*
       <img src="https://skillicons.dev/icons?i=nextjs,supabase,redis,postgres" height="28" />
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://www.doremusicakademi.com"><img src="assets/doremusicakademi.jpg" alt="doremusic Akademi" /></a>
+      <h3><a href="https://www.doremusicakademi.com">doremusic Akademi</a></h3>
+      Music school with online and in-person lessons. I built the academy management panels.
+      <br /><br />
+      <img src="https://skillicons.dev/icons?i=laravel,php,postgres" height="28" />
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://rhym.com.tr"><img src="assets/rhym.jpg" alt="Rhym" /></a>
+      <h3><a href="https://rhym.com.tr">Rhym</a></h3>
+      Marketplace for new and used music gear. I built the mobile apps.
+      <br /><br />
+      <img src="https://skillicons.dev/icons?i=react,nextjs,dotnet" height="28" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://mingapp.co"><img src="assets/mingapp.jpg" alt="Ming" /></a>
+      <h3><a href="https://mingapp.co">Ming</a> <sub>2022–2023</sub></h3>
+      Employee app and internal communication platform for companies.
+      <br /><br />
+      <img src="https://skillicons.dev/icons?i=react,firebase,nodejs" height="28" />
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://www.boyner.com.tr"><img src="assets/boyner.jpg" alt="Boyner" /></a>
+      <h3><a href="https://www.boyner.com.tr">Boyner</a> <sub>2022</sub></h3>
+      Shopping app for Boyner. I built the mobile app.
+      <br /><br />
+      <img src="https://skillicons.dev/icons?i=react,ts" height="28" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://40ayak.com"><img src="assets/40ayak.jpg" alt="40Ayak" /></a>
+      <h3><a href="https://40ayak.com">40Ayak</a> <sub>2021</sub></h3>
+      Freight platform that connects shippers and carriers.
+      <br /><br />
+      <img src="https://skillicons.dev/icons?i=react,nodejs,postgres" height="28" />
+    </td>
+  </tr>
 </table>
 
 ## Open source
@@ -137,10 +192,7 @@ flowchart LR
 
 | Project | Description | Stack |
 |---|---|---|
-| **Ming** | Internal communication platform for organisations | React Native · Firebase · Node.js |
-| **Rhym** | P2P music-instrument marketplace with wallet and escrow | React Native · Next.js · .NET |
 | **UcuzYolu** | Travel platform with live flight, hotel and bus integrations | React Native · RTK Query · Supabase |
-| **40Ayak** | Container tracking for port operations | React Native · PostgreSQL · Socket.IO |
 | **IoT & GSM meters** | Smart-home modules and remote utility meter readers, from PCB to cloud | Embedded C · PCB · MQTT |
 
 </details>
